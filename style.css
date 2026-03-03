@@ -1,0 +1,279 @@
+/* --- Biến màu sắc (Tông Xám Xanh chủ đạo) --- */
+:root {
+    --bg-color: #f4f7f6;
+    --text-main: #37474f; /* Xám xanh đậm */
+    --text-light: #78909c; /* Xám xanh nhạt */
+    --primary-color: #455a64; /* Xám xanh chủ đạo */
+    --accent-color: #607d8b; /* Xám xanh tạo điểm nhấn */
+    --hover-color: #90a4ae;
+    --white: #ffffff;
+    --footer-bg: #cfd8dc; /* Xám tiêu chuẩn cho footer */
+    --shadow: 0 4px 12px rgba(69, 90, 100, 0.1);
+    --transition: all 0.3s ease;
+}
+
+/* --- Khởi tạo cơ bản --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Hiệu ứng cuộn trang mượt */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+/* --- Header & Navigation --- */
+.header {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.logo-icon {
+    font-size: 1.5rem;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    margin-left: 20px;
+    transition: var(--transition);
+}
+
+.navbar a:hover {
+    color: var(--accent-color);
+    text-shadow: 0 0 8px rgba(96, 125, 139, 0.3);
+}
+
+/* --- Hero Section (Giới thiệu) --- */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+    color: var(--accent-color);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.description {
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+/* --- Grid Container (Cho Kỹ năng & Dự án) --- */
+.grid-container {
+    display: grid;grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* --- Cards --- */
+.card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border-top: 4px solid var(--accent-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(69, 90, 100, 0.15);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.tag-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tag-list li {
+    background-color: var(--bg-color);
+    color: var(--accent-color);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* --- Project Cards (Tinh chỉnh riêng) --- */
+.project-card {
+    border-top: none;
+    border-left: 4px solid var(--primary-color);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--footer-bg);
+    padding: 40px 0 20px 0;
+    text-align: center;
+    color: var(--text-main);
+}
+
+.footer-info {
+    margin-bottom: 30px;
+}
+
+.footer-info h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    margin-bottom: 5px;
+}
+
+.footer-info a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-info a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(69, 90, 100, 0.2);
+    padding-top: 20px;
+    font-style: italic;
+    color: var(--text-light);
+}
+
+/* --- Responsive (Cho điện thoại di động) --- */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .navbar {
+        margin-top: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        margin-left: 0;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .description {
+        text-align: center;
+    }
+}
